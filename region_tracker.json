@@ -1,12 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-01": {
-      "signals": {
-        "china_signal": "Chinese state media (CGTN, Global Times) and the Foreign Ministry continued a coordinated pressure campaign urging Japan to honor NPT obligations and abandon what Beijing frames as nuclear ambitions, while also pressing Tokyo to 'seriously reflect on and correct wrongdoings.' China's Foreign Ministr",
-        "dprk_signal": "North Korea fired several ballistic missiles as the APEC Summit approaches, per TOLOnews citing KCNA-Xinhua. The launches continue Pyongyang's pattern of missile activity timed to multilateral diplomatic events and sustain the pressure campaign against Japan's defense buildup documented over the pas"
-      },
-      "watch_flag": false
-    },
     "2026-10-02": {
       "signals": {
         "china_signal": "China's Foreign Ministry, via CGTN, stated Japan has 'no room for bargaining over nuclear obligations,' continuing Beijing's sustained pressure campaign against Defense Minister Koizumi's nuclear-debate remarks. Chinese state media also cited 'undeniable facts' in the case of a former SDF officer's ",
@@ -466,7 +459,15 @@
         "russia_signal": "TASS reports that 75% of Japanese surveyed approved of the Takaichi-Putin talks at APEC, citing a Japanese survey; no new Russian military incidents near Japanese airspace or waters are reported today. The FSB detention of Hokkaido Shimbun journalist Yuki Imai in Yuzhno-Sakhalinsk remains the active"
       },
       "watch_flag": false
+    },
+    "2026-12-01": {
+      "signals": {
+        "china_signal": "China's Foreign Ministry protested a Nagasaki museum's renaming of the 'Nanjing Massacre' as the 'Nanjing Incident,' with CGTN and Global Times both carrying statements calling the wording change a distortion of historical fact. China separately extended its visa-free entry program for Japanese nati",
+        "dprk_signal": "North Korean leader Kim Jong Un departed Pyongyang and entered China early Tuesday, per Kyodo News, with Asahi reporting a summit with Xi Jinping has taken place under state-guest protocol — described as the first such encounter in 44 years. KCNA separately reported Kim ordered expansion of missile ",
+        "russia_signal": "TASS reports a Russian minister stated Japan maintains interest in Russian Arctic LNG projects, a signal Moscow is actively managing the economic dimension of the bilateral relationship even as the FSB continues to hold Hokkaido Shimbun journalist Yuki Imai on espionage charges in Yuzhno-Sakhalinsk "
+      },
+      "watch_flag": false
     }
   },
-  "last_updated": "2026-11-30T12:05:48.969176+00:00"
+  "last_updated": "2026-12-01T12:05:40.534825+00:00"
 }

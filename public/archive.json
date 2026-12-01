@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-01",
+    "filename": "2026-12-01.html",
+    "re_line": "BOJ December hike odds at 86% \u00b7 Kim enters China \u00b7 Japan-UAE oil stockpile deal \u00b7 Diet seat-cut bill passes lower house",
+    "top_stories": 6,
+    "word_count": 1439
+  },
+  {
     "date": "2026-11-30",
     "filename": "2026-11-30.html",
     "re_line": "BOJ Ueda signals Dec hike \u00b7 Japan weighs non-nuclear arms rule change \u00b7 Takaichi approval slips \u00b7 Kim to visit China \u00b7 Korea-Japan lawmakers meet",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 4,
     "word_count": 1688
-  },
-  {
-    "date": "2026-08-03",
-    "filename": "2026-08-03.html",
-    "top_stories": 3,
-    "overnight_items": 4,
-    "word_count": 1723
   }
 ]
