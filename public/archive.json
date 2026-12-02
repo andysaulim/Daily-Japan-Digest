@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-02",
+    "filename": "2026-12-02.html",
+    "re_line": "Yen slides past \u00a5160 \u00b7 BOJ rate hike signals \u00b7 Japan defense export target \u00b7 PLA East China Sea patrols \u00b7 Buffett legacy",
+    "top_stories": 5,
+    "word_count": 1353
+  },
+  {
     "date": "2026-12-01",
     "filename": "2026-12-01.html",
     "re_line": "BOJ December hike odds at 86% \u00b7 Kim enters China \u00b7 Japan-UAE oil stockpile deal \u00b7 Diet seat-cut bill passes lower house",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 4,
     "word_count": 1977
-  },
-  {
-    "date": "2026-08-04",
-    "filename": "2026-08-04.html",
-    "top_stories": 3,
-    "overnight_items": 4,
-    "word_count": 1688
   }
 ]
