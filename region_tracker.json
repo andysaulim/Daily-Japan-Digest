@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-03": {
-      "signals": {
-        "china_signal": "China's Foreign Ministry, per reporting in the adversary-signal tracker, dropped the 'Prime Minister' title when referring to Takaichi — a deliberate diplomatic slight documented in Korean-language reporting — continuing Beijing's coordinated messaging campaign that has included denying Takaichi the",
-        "dprk_signal": "North Korea launched a ballistic missile toward the Sea of Japan on Saturday, with Japan's Defense Ministry tracking an approximately *680 km* flight terminating outside Japan's EEZ; Kim Jong Un's sister confirmed via Yonhap it was an intermediate-range strategic missile fired during a 'firing drill",
-        "russia_signal": "Japan imposed its first Russia sanctions package since Putin's visit to a disputed Northern Territory island, designating shadow-fleet vessels and Russian individuals under the Foreign Exchange and Foreign Trade Act. Chief Cabinet Secretary Kihara said Tokyo 'takes note' of Putin's recent positive r"
-      },
-      "watch_flag": true
-    },
     "2026-10-04": {
       "signals": {
         "china_signal": "China's Foreign Ministry continued its deliberate diplomatic slight of dropping the 'Prime Minister' title when referring to Takaichi, referring to her by name only — a protocol signal documented in Korean-language reporting and continuing a coordinated messaging campaign that has tracked her since ",
@@ -467,7 +459,15 @@
         "russia_signal": "No new Russian military incidents near Japanese airspace or waters are reported today. The FSB detention of Hokkaido Shimbun journalist Yuki Imai in Yuzhno-Sakhalinsk and the unresolved post-APEC Russia-Japan diplomatic signaling remain the active bilateral pressure threads."
       },
       "watch_flag": false
+    },
+    "2026-12-03": {
+      "signals": {
+        "china_signal": "China's PLA Eastern Theater Command announced it conducted 'combat readiness' air patrols over East China Sea airspace Thursday, explicitly characterizing them as 'a necessary response to Japan's provocative acts' — without specifying which acts — marking the second consecutive day of Chinese milita",
+        "dprk_signal": "Kim Jong Un is returning home after completing his state visit to China, which included an Asahi-reported summit with Xi Jinping described as the first under state-guest protocol in 44 years. North Korea also quietly welcomed two groups of ethnic Korean residents of Japan this week, per Japan Times,",
+        "russia_signal": "Russia's FSB continues to hold Hokkaido Shimbun journalist Yuki Imai on espionage suspicion in Yuzhno-Sakhalinsk; NHK World reports Russia has formally stated the detained Japanese national was not acting as a journalist. No new Russian military incidents near Japanese airspace or waters are reporte"
+      },
+      "watch_flag": false
     }
   },
-  "last_updated": "2026-12-02T12:05:40.362065+00:00"
+  "last_updated": "2026-12-03T12:07:04.981965+00:00"
 }

@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-03",
+    "filename": "2026-12-03.html",
+    "re_line": "China ECS air patrols \u00b7 Yen past 160, Katayama-Bessent talks \u00b7 Rapidus delay \u00b7 Hokkaido counterstrike deployment \u00b7 Kim returns from China",
+    "top_stories": 6,
+    "word_count": 1372
+  },
+  {
     "date": "2026-12-02",
     "filename": "2026-12-02.html",
     "re_line": "Yen slides past \u00a5160 \u00b7 BOJ rate hike signals \u00b7 Japan defense export target \u00b7 PLA East China Sea patrols \u00b7 Buffett legacy",
@@ -844,12 +851,5 @@
     "top_stories": 4,
     "overnight_items": 4,
     "word_count": 2111
-  },
-  {
-    "date": "2026-08-05",
-    "filename": "2026-08-05.html",
-    "top_stories": 3,
-    "overnight_items": 4,
-    "word_count": 1977
   }
 ]
