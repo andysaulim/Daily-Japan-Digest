@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-04": {
-      "signals": {
-        "china_signal": "China's Foreign Ministry continued its deliberate diplomatic slight of dropping the 'Prime Minister' title when referring to Takaichi, referring to her by name only — a protocol signal documented in Korean-language reporting and continuing a coordinated messaging campaign that has tracked her since ",
-        "dprk_signal": "North Korea conducted a hypersonic intermediate-range strategic missile drill with Kim Jong Un personally overseeing the launch; Pyongyang claimed the weapon flew *1,000 km*, exceeding South Korean and Japanese tracking estimates by approximately 300 km, and featured AI guidance and evasive flight c",
-        "russia_signal": "Japan imposed its latest Russia sanctions package designating shadow-fleet vessels and Russian individuals — framed by Nikkei Asia as the first measures since Putin's visit to a disputed Northern Territory island — continuing Tokyo's G7-aligned Russia pressure track."
-      },
-      "watch_flag": true
-    },
     "2026-10-05": {
       "signals": {
         "china_signal": "China's Foreign Ministry continued its deliberate protocol slight of referring to Prime Minister Takaichi by name only — dropping her title — continuing a coordinated diplomatic-messaging campaign documented across the past two weeks. Separately, Japanese companies are exiting China at a record pace",
@@ -467,7 +459,15 @@
         "russia_signal": "Russia's FSB continues to hold Hokkaido Shimbun journalist Yuki Imai on espionage suspicion in Yuzhno-Sakhalinsk; NHK World reports Russia has formally stated the detained Japanese national was not acting as a journalist. No new Russian military incidents near Japanese airspace or waters are reporte"
       },
       "watch_flag": false
+    },
+    "2026-12-04": {
+      "signals": {
+        "china_signal": "China's PLA Eastern Theater Command conducted combat-readiness air patrols over the East China Sea for at least a third consecutive day, explicitly citing Japan's 'provocative acts' as justification — without specifying which acts — per China MOFA and Global Times. Chief Cabinet Secretary Kihara rej",
+        "dprk_signal": "Kim Jong Un has returned to North Korea after completing his first state-visit to China — described by Asahi as the first under state-guest protocol in 44 years — with Asahi reporting the summit with Xi Jinping took place and Kim assessed it as fruitful. No new DPRK missile launches or EEZ splashdow",
+        "russia_signal": "No new Russian military incidents near Japanese airspace or waters are reported in today's articles. The FSB detention of Hokkaido Shimbun journalist Yuki Imai in Yuzhno-Sakhalinsk and unresolved post-APEC Russia-Japan diplomatic signalling remain the active bilateral pressure threads. Bloomberg sep"
+      },
+      "watch_flag": false
     }
   },
-  "last_updated": "2026-12-03T12:07:04.981965+00:00"
+  "last_updated": "2026-12-04T12:07:06.715299+00:00"
 }
