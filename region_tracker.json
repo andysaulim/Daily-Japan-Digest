@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-06": {
-      "signals": {
-        "china_signal": "Global Times published a piece characterizing Prime Minister Takaichi's 'important neighbor' framing of China as masking 'continued provocation,' continuing Beijing's coordinated messaging campaign against Tokyo's regional posture. No new China Coast Guard or PLA activity near the Senkakus was repor",
-        "dprk_signal": "North Korea's hypersonic intermediate-range missile test — in which Pyongyang claims AI-guided evasive flight over *1,000 km*, exceeding South Korean and Japanese tracking estimates — continues to generate analytical coverage; Pyongyang specifically claimed the weapon's 'skip points' expose gaps in ",
-        "russia_signal": "TASS reported Russia's position that Japan 'continues to provoke deterioration of relations,' maintaining Moscow's declaratory campaign linking Tokyo's defense buildup to bilateral tensions. No new air or naval incursions near Hokkaido or the Northern Territories were reported today."
-      },
-      "watch_flag": true
-    },
     "2026-10-07": {
       "signals": {
         "china_signal": "Beijing has left Tokyo uncertain whether Xi Jinping will hold a bilateral summit with Takaichi at APEC, amid unresolved demands that Takaichi resolve her Taiwan-related remarks — a precondition China's Foreign Minister Wang Yi raised directly with former Foreign Minister Iwaya. China's coordinated p",
@@ -467,7 +459,15 @@
         "russia_signal": "Japan scrambled fighter jets after a Russian military helicopter launched from a Russian warship flew near the Senkaku Islands — described by the Japan Times as the first such Russian helicopter flight in the area in more than 10 years — adding a new Russian military vector to the Senkaku threat env"
       },
       "watch_flag": true
+    },
+    "2026-12-06": {
+      "signals": {
+        "china_signal": "China's coast guard reported expelling a Japanese fishing boat from waters near the disputed Senkaku/Diaoyu Islands, with Xinhua characterizing the action as lawful enforcement. This follows at least three consecutive days of PLA Eastern Theater Command combat-readiness air patrols over the East Chi",
+        "dprk_signal": "South Korean intelligence warns that North Korea is close to completing construction of an *8,700-ton-displacement* nuclear submarine, per Zona Militar citing ROK intelligence; no new DPRK missile launches or EEZ splashdowns near Japan are reported in today's articles.",
+        "russia_signal": "Japan scrambled fighter jets after a Russian military helicopter launched from a Russian warship flew near the Senkaku Islands — described by the Japan Times as the first such Russian helicopter flight in the area in more than 10 years. Japanese Ambassador to Russia Akira Muto separately pledged con"
+      },
+      "watch_flag": false
     }
   },
-  "last_updated": "2026-12-05T12:05:16.364297+00:00"
+  "last_updated": "2026-12-06T12:04:28.174603+00:00"
 }

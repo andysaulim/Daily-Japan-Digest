@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-06",
+    "filename": "2026-12-06.html",
+    "re_line": "Hegseth presses Japan on defense spending \u00b7 BOJ set for Dec rate hike \u00b7 CCG expels Japanese boat near Senkakus \u00b7 MOFA chief visits Tonga",
+    "top_stories": 5,
+    "word_count": 1173
+  },
+  {
     "date": "2026-12-05",
     "filename": "2026-12-05.html",
     "re_line": "Russia helicopter near Senkakus \u00b7 GSDF cut 10K \u00b7 BOJ Dec hike likely \u00b7 GSDF budget \u00a570T \u00b7 Yen at 161",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 4,
     "word_count": 1386
-  },
-  {
-    "date": "2026-08-08",
-    "filename": "2026-08-08.html",
-    "top_stories": 4,
-    "overnight_items": 4,
-    "word_count": 1490
   }
 ]
