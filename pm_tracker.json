@@ -1,6 +1,13 @@
 {
   "appearances": [
     {
+      "date": "2026-12-07",
+      "activity": "Prime Minister Takaichi testified before the Upper House special committee on her cash-benefit proposal and denied that a consumption tax cut would reduce the defense budget, and separately addressed the yen-coordination statement with the US via press.",
+      "source": "digest",
+      "url": "",
+      "recorded_at": "2026-12-07T12:05:18.464013+00:00"
+    },
+    {
       "date": "2026-12-02",
       "activity": "Prime Minister Sanae Takaichi recorded a video message for the Asia-Africa-Arab 55 General Assembly, per a Kantei release.",
       "source": "digest",
@@ -454,42 +461,7 @@
       "source": "digest",
       "url": "",
       "recorded_at": "2026-09-09T13:42:18.813543+00:00"
-    },
-    {
-      "date": "2026-09-07",
-      "activity": "PM Takaichi stepped up cabinet reshuffle planning with an explicit focus on US-savvy ministers and lauded the transparency of Japan's record FY2027 budget requests, per Nikkei Asia and Japan Times reporting on her public statements.",
-      "source": "digest",
-      "url": "",
-      "recorded_at": "2026-09-07T11:05:12.517955+00:00"
-    },
-    {
-      "date": "2026-09-06",
-      "activity": "PM Takaichi confirmed to address the UN General Assembly on September 22; separately reported rejecting criticism over the revised Imperial House Law and lauding transparency of record FY2027 budget requests.",
-      "source": "digest",
-      "url": "",
-      "recorded_at": "2026-09-06T11:04:16.804188+00:00"
-    },
-    {
-      "date": "2026-09-05",
-      "activity": "PM Takaichi praised the transparency of Japan's record FY2027 budget requests and the government confirmed it is considering forgoing a second FY2026 supplementary budget, per Japan Times and Jiji Press.",
-      "source": "digest",
-      "url": "",
-      "recorded_at": "2026-09-05T11:04:44.093021+00:00"
-    },
-    {
-      "date": "2026-09-04",
-      "activity": "PM Takaichi presided over the Self-Defense Forces Senior Commanders' Conference in Tokyo and pledged to accelerate AI and unmanned defense asset introduction into SDF operations.",
-      "source": "digest",
-      "url": "",
-      "recorded_at": "2026-09-04T11:05:04.760826+00:00"
-    },
-    {
-      "date": "2026-09-03",
-      "activity": "PM Takaichi held a telephone summit with Nepal's prime minister seeking cooperation in the search for five Japanese nationals missing in Nepalese floods, per the Prime Minister's Office.",
-      "source": "digest",
-      "url": "",
-      "recorded_at": "2026-09-03T11:05:48.863968+00:00"
     }
   ],
-  "last_updated": "2026-12-02T12:05:40.361422+00:00"
+  "last_updated": "2026-12-07T12:05:18.464072+00:00"
 }
