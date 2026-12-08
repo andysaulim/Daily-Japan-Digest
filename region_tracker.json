@@ -1,12 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-08": {
-      "signals": {
-        "china_signal": "Japan's Ministry of Foreign Affairs formally protested Beijing's deliberate omission of Prime Minister Takaichi's title — Chinese Foreign Ministry spokesperson Guo Jiakun referred to her as 'Sanae Takaichi' without the prime ministerial title at a news conference last month, a documented protocol sl",
-        "russia_signal": "NHK World reported a Russian strike hit a Japan Tobacco International subsidiary facility in Ukraine; the incident has no direct Japan security implication but underscores Russia's willingness to target Japanese-linked commercial assets in the conflict zone."
-      },
-      "watch_flag": false
-    },
     "2026-10-09": {
       "signals": {
         "china_signal": "Beijing rejected Tokyo's protest over China dropping Takaichi's prime-ministerial title, with its Foreign Ministry saying 'genuine respect lies in facing history'; a Chinese envoy also condemned Japan's 'remilitarization push' at the UN. The title dispute runs alongside unresolved demands that Takai",
@@ -467,7 +460,14 @@
         "russia_signal": "Japan announced it will strengthen intelligence capabilities following reports that a Russian spy suspected of procuring missile parts from Japan had returned to Tokyo. The announcement builds on last week's scramble triggered by a Russian military helicopter near the Senkakus — described as the fir"
       },
       "watch_flag": false
+    },
+    "2026-12-08": {
+      "signals": {
+        "china_signal": "China's Foreign Ministry spokesperson issued a press conference on December 7 that addressed the Tokyo train-platform attack, expressing regret while explicitly denying that Chinese anti-Japan educational content played any role — a denial that itself became a flashpoint. Tokyo Governor Koike's sepa",
+        "russia_signal": "Chief Cabinet Secretary Kihara confirmed at the December 8 morning press conference that Japan will strengthen its intelligence capabilities following reports that a Russian national suspected of procuring missile parts from Japan had returned to Tokyo. The announcement builds on the December 6 scra"
+      },
+      "watch_flag": false
     }
   },
-  "last_updated": "2026-12-07T12:05:18.465025+00:00"
+  "last_updated": "2026-12-08T12:05:27.867949+00:00"
 }

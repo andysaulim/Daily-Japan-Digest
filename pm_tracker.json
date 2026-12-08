@@ -1,6 +1,13 @@
 {
   "appearances": [
     {
+      "date": "2026-12-08",
+      "activity": "Prime Minister Takaichi personally assumed oversight of the successor Defense Buildup Program review, with Japan Forward reporting she is managing the process directly from the Kantei as the budget envelope approaches ¥70 trillion.",
+      "source": "digest",
+      "url": "",
+      "recorded_at": "2026-12-08T12:05:27.866954+00:00"
+    },
+    {
       "date": "2026-12-07",
       "activity": "Prime Minister Takaichi testified before the Upper House special committee on her cash-benefit proposal and denied that a consumption tax cut would reduce the defense budget, and separately addressed the yen-coordination statement with the US via press.",
       "source": "digest",
@@ -463,5 +470,5 @@
       "recorded_at": "2026-09-09T13:42:18.813543+00:00"
     }
   ],
-  "last_updated": "2026-12-07T12:05:18.464072+00:00"
+  "last_updated": "2026-12-08T12:05:27.867004+00:00"
 }

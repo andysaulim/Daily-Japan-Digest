@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08",
+    "filename": "2026-12-08.html",
+    "re_line": "BOJ rate hike to 1.5% signaled \u00b7 Q3 GDP contracts deeper \u00b7 Defense budget review \u00b7 Koizumi pushes back on US pressure \u00b7 Japan-ROK warmth",
+    "top_stories": 6,
+    "word_count": 1329
+  },
+  {
     "date": "2026-12-07",
     "filename": "2026-12-07.html",
     "re_line": "BOJ signals December rate hike to 1.5% \u00b7 Pentagon presses Japan on defense spending \u00b7 Patriot output denied \u00b7 Yen at 160",
@@ -844,12 +851,5 @@
     "top_stories": 4,
     "overnight_items": 4,
     "word_count": 1813
-  },
-  {
-    "date": "2026-08-10",
-    "filename": "2026-08-10.html",
-    "top_stories": 3,
-    "overnight_items": 4,
-    "word_count": 1209
   }
 ]
