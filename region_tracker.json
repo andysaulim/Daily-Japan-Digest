@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-09": {
-      "signals": {
-        "china_signal": "Beijing rejected Tokyo's protest over China dropping Takaichi's prime-ministerial title, with its Foreign Ministry saying 'genuine respect lies in facing history'; a Chinese envoy also condemned Japan's 'remilitarization push' at the UN. The title dispute runs alongside unresolved demands that Takai",
-        "dprk_signal": "No new North Korean launch reported today; South Korean and Japanese vice defense ministers met in Japan and reaffirmed coordination against DPRK nuclear and missile threats, and South Korea test-fired its first domestic hypersonic weapon.",
-        "russia_signal": "Japan protested Russia's request for the extradition of ICC President Tomoko Akane and eight other court officials, calling it 'regrettable'; a Russian Embassy vehicle was also involved in a traffic incident near the Foreign Ministry, leaving four slightly injured."
-      },
-      "watch_flag": false
-    },
     "2026-10-10": {
       "signals": {
         "china_signal": "Four Chinese Coast Guard vessels temporarily entered Senkaku territorial waters today — a territorial-water intrusion continuing a near-daily patrol pattern. Beijing's state media continued a coordinated messaging campaign on multiple fronts: Global Times published pieces calling Japan's protocol co",
@@ -467,7 +459,15 @@
         "russia_signal": "Chief Cabinet Secretary Kihara confirmed at the December 8 morning press conference that Japan will strengthen its intelligence capabilities following reports that a Russian national suspected of procuring missile parts from Japan had returned to Tokyo. The announcement builds on the December 6 scra"
       },
       "watch_flag": false
+    },
+    "2026-12-09": {
+      "signals": {
+        "china_signal": "China's Foreign Ministry (via CGTN) warned that 'attempts to stir up hatred over Japan incident warrant vigilance,' referencing the Tokyo train platform attack, while China and Russia issued a joint statement agreeing to counter Japan's 'rearmament' (NHK World). China's Coast Guard separately report",
+        "dprk_signal": "North Korea launched multiple suspected short-range ballistic missiles toward the East Sea on December 9 — the first launch in 39 days — with South Korea's military and Japan's MOD issuing flash alerts; the projectiles are believed to have fallen outside Japan's EEZ. The launches come immediately af",
+        "russia_signal": "Russia's Ministry of Foreign Affairs lodged a formal diplomatic protest with Japan over plans to deploy long-range missiles to Hokkaido and vowed countermeasures; Russia's Security Council stated it will respond if new threats from Japan emerge. Russia's former Defense Minister Shoigu separately exp"
+      },
+      "watch_flag": true
     }
   },
-  "last_updated": "2026-12-08T12:05:27.867949+00:00"
+  "last_updated": "2026-12-09T12:07:17.342863+00:00"
 }
