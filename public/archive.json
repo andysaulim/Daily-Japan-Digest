@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-10",
+    "filename": "2026-12-10.html",
+    "re_line": "BOJ December hike imminent \u00b7 Russia extends journalist detention \u00b7 DPRK fires 2 missiles \u00b7 Nuclear port-call policy shift \u00b7 Yen at 4-month low",
+    "top_stories": 6,
+    "word_count": 1647
+  },
+  {
     "date": "2026-12-09",
     "filename": "2026-12-09.html",
     "re_line": "DPRK fires multiple ballistic missiles \u00b7 BOJ Ueda signals December hike \u00b7 Russia protests Hokkaido missiles \u00b7 LDP proposes \u00a586T defense plan",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 4,
     "word_count": 1707
-  },
-  {
-    "date": "2026-08-12",
-    "filename": "2026-08-12.html",
-    "top_stories": 3,
-    "overnight_items": 3,
-    "word_count": 1583
   }
 ]

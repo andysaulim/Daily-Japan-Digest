@@ -10,12 +10,12 @@ Automated daily intelligence briefing on Japan and the US-Japan alliance for the
 
 | Metric | Value |
 | --- | --- |
-| Last generated | Dec 9, 2026 at 7:07 AM ET |
-| Digest date | Wednesday, December 9, 2026 |
-| Articles collected | 112 |
-| Unique sources | 8 |
+| Last generated | Dec 10, 2026 at 7:06 AM ET |
+| Digest date | Thursday, December 10, 2026 |
+| Articles collected | 100 |
+| Unique sources | 11 |
 | Top stories | 6 |
-| Word count | ~799 |
+| Word count | ~1,129 |
 | PM appeared | No |
 
 ## How It Works
