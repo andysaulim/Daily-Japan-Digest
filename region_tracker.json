@@ -1,12 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-11": {
-      "signals": {
-        "china_signal": "Japan lodged a formal complaint with Beijing over China's deliberate omission of Prime Minister Takaichi's title — referring to her as 'Sanae Takaichi' without the prime-ministerial designation — continuing a documented protocol-slight campaign. Japan Times commentary today also frames the Japan-Chi",
-        "dprk_signal": "An expert analysis reported via Inquirer.net assesses North Korea as capable of overwhelming US homeland missile defense, a finding with direct implications for Japan's extended deterrence calculus. No new DPRK launch or EEZ splashdown was reported today."
-      },
-      "watch_flag": false
-    },
     "2026-10-12": {
       "signals": {
         "china_signal": "No new Tier 4 China Coast Guard or PLA activity data collected today. Prior tracker: four CCG vessels entered Senkaku territorial waters October 10; Beijing's protocol-slight campaign against PM Takaichi continues. No update available from today's scrape.",
@@ -467,7 +460,15 @@
         "russia_signal": "A Moscow court extended Hokkaido Shimbun journalist Yuki Imai's detention by three months and Russia formally indicted him on espionage charges, drawing Japan's formal protest and a government statement calling the ruling 'extremely regrettable.' Russia's prior warning against deploying long-range m"
       },
       "watch_flag": false
+    },
+    "2026-12-11": {
+      "signals": {
+        "china_signal": "China's Foreign Ministry voiced 'grave concern' over Japan's Hokkaido missile deployment and demanded Tokyo 'immediately stop relevant actions,' while CGTN quoted the Foreign Ministry calling Japan's pursuit of 'so-called denial capabilities' something that 'must be firmly rejected.' No new Senkaku ",
+        "dprk_signal": "North Korea launched multiple short-range ballistic missiles toward the Sea of Japan for a second consecutive day on December 11, with Japan's MOD and Coast Guard issuing flash alerts and projectiles assessed as falling outside Japan's EEZ. South Korea, the US, and Japan held a trilateral phone cons",
+        "russia_signal": "Russia had already lodged a formal diplomatic protest over the Hokkaido missile deployment plans and vowed countermeasures; today's deployment of the system makes that threat posture operational. The detention of Hokkaido Shimbun journalist Yuki Imai, extended by a Moscow court on December 10, remai"
+      },
+      "watch_flag": true
     }
   },
-  "last_updated": "2026-12-10T12:06:48.248943+00:00"
+  "last_updated": "2026-12-11T12:04:55.943043+00:00"
 }
