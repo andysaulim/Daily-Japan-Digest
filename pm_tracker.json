@@ -1,6 +1,13 @@
 {
   "appearances": [
     {
+      "date": "2026-12-12",
+      "activity": "Prime Minister Takaichi announced the ¥66.3 trillion five-year defense spending plan and separately spoke to the press regarding the detention of a Japanese national in Russia, per the Prime Minister's Office.",
+      "source": "digest",
+      "url": "",
+      "recorded_at": "2026-12-12T12:06:05.968389+00:00"
+    },
+    {
       "date": "2026-12-11",
       "activity": "Prime Minister **Sanae Takaichi** ordered information-gathering after North Korea's ballistic missile launch, per Japan Wire by Kyodo News, and is scheduled to attend a Senate committee meeting today per Nippon.com.",
       "source": "digest",
@@ -449,5 +456,5 @@
       "recorded_at": "2026-09-14T13:35:25.065871+00:00"
     }
   ],
-  "last_updated": "2026-12-11T12:04:55.942210+00:00"
+  "last_updated": "2026-12-12T12:06:05.968451+00:00"
 }

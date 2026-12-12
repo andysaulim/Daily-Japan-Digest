@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-12",
+    "filename": "2026-12-12.html",
+    "re_line": "Japan sets \u00a566.3T defense plan \u00b7 US 'encouraged' but wants more \u00b7 DPRK 2nd-day missile launches \u00b7 China slams Hokkaido deployment \u00b7 Yen near intervention levels",
+    "top_stories": 6,
+    "word_count": 1370
+  },
+  {
     "date": "2026-12-11",
     "filename": "2026-12-11.html",
     "re_line": "Hokkaido missile deployment \u00b7 DPRK back-to-back launches \u00b7 BOJ Dec hike near-certain \u00b7 Diet extended \u00b7 Yen verbal intervention",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 4,
     "word_count": 1679
-  },
-  {
-    "date": "2026-08-14",
-    "filename": "2026-08-14.html",
-    "top_stories": 3,
-    "overnight_items": 3,
-    "word_count": 1723
   }
 ]

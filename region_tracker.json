@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-12": {
-      "signals": {
-        "china_signal": "No new Tier 4 China Coast Guard or PLA activity data collected today. Prior tracker: four CCG vessels entered Senkaku territorial waters October 10; Beijing's protocol-slight campaign against PM Takaichi continues. No update available from today's scrape.",
-        "dprk_signal": "North Korea fired multiple ballistic missiles into the Sea of Japan; at least two fell outside Japan's EEZ. South Korea's Joint Chiefs of Staff confirmed the launch. The event follows the hypersonic IRBM test in early October and multiple short- and medium-range launches in recent weeks.",
-        "russia_signal": "No new Tier 4 Russia data collected today. Prior tracker: Japan protested Russia's ICC extradition request (October 9-10); TASS reporting on Japan's shadow-fleet sanctions and peace treaty signals ongoing. No update from today's scrape."
-      },
-      "watch_flag": true
-    },
     "2026-10-13": {
       "signals": {
         "china_signal": "China's Global Times published a piece urging Japan's leaders to 'heed voices of justice at home,' continuing Beijing's coordinated messaging campaign against Tokyo. No new China Coast Guard territorial-water intrusion or PLA activity near the Senkakus was reported in today's Tier 4 data; the prior ",
@@ -468,7 +460,15 @@
         "russia_signal": "Russia had already lodged a formal diplomatic protest over the Hokkaido missile deployment plans and vowed countermeasures; today's deployment of the system makes that threat posture operational. The detention of Hokkaido Shimbun journalist Yuki Imai, extended by a Moscow court on December 10, remai"
       },
       "watch_flag": true
+    },
+    "2026-12-12": {
+      "signals": {
+        "china_signal": "China's Foreign Ministry spokesperson Mao Ning issued a formal protest at the December 11 press conference over Japan's deployment of a surface-to-surface counterstrike missile system to a second site, calling it a 'denial capability' that 'must be firmly rejected' and urging Tokyo to 'immediately s",
+        "dprk_signal": "North Korea launched ballistic missiles for a second consecutive day on December 11, firing multiple projectiles off its eastern coast toward the Sea of Japan; Japan's MOD and Coast Guard issued flash alerts with splashdowns assessed outside Japan's EEZ. North Korea has not publicly commented on eit",
+        "russia_signal": "Russia's TASS published an expert assessment claiming Russia's Iskander missile system can neutralize Japan's Type-25 surface-to-surface missiles, in direct response to Japan's second counterstrike missile deployment. This follows Russia's formal diplomatic protest over the first Hokkaido deployment"
+      },
+      "watch_flag": true
     }
   },
-  "last_updated": "2026-12-11T12:04:55.943043+00:00"
+  "last_updated": "2026-12-12T12:06:05.969537+00:00"
 }
