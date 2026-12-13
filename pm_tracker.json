@@ -1,6 +1,13 @@
 {
   "appearances": [
     {
+      "date": "2026-12-13",
+      "activity": "Prime Minister Sanae Takaichi departed Japan on Sunday for a five-day US trip to attend the G20 summit in Miami, with a Trump bilateral unconfirmed as of departure.",
+      "source": "digest",
+      "url": "",
+      "recorded_at": "2026-12-13T12:04:40.943918+00:00"
+    },
+    {
       "date": "2026-12-12",
       "activity": "Prime Minister Takaichi announced the ¥66.3 trillion five-year defense spending plan and separately spoke to the press regarding the detention of a Japanese national in Russia, per the Prime Minister's Office.",
       "source": "digest",
@@ -456,5 +463,5 @@
       "recorded_at": "2026-09-14T13:35:25.065871+00:00"
     }
   ],
-  "last_updated": "2026-12-12T12:06:05.968451+00:00"
+  "last_updated": "2026-12-13T12:04:40.943961+00:00"
 }

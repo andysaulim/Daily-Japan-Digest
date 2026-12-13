@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-13": {
-      "signals": {
-        "china_signal": "China's Global Times published a piece urging Japan's leaders to 'heed voices of justice at home,' continuing Beijing's coordinated messaging campaign against Tokyo. No new China Coast Guard territorial-water intrusion or PLA activity near the Senkakus was reported in today's Tier 4 data; the prior ",
-        "dprk_signal": "North Korea fired *multiple ballistic missiles* into the Sea of Japan early Monday; KCNA claimed the salvo tested an upgraded 'tactical' ballistic missile and declared it a 'big success,' with one missile reportedly traveling over 910 km. South Korea, the US, and Japan held immediate trilateral cons",
-        "russia_signal": "No new Russian military activity near Hokkaido or the Northern Territories was reported in today's Tier 4 data; the prior tracker records Japan's ongoing protest of Russia's extradition request targeting ICC President Akane."
-      },
-      "watch_flag": true
-    },
     "2026-10-14": {
       "signals": {
         "china_signal": "A Chinese aircraft carrier group entered the western Pacific — Japan's defense establishment is monitoring the deployment closely. Separately, a Chinese delegation from Heilongjiang visited a Russia-held island claimed by Japan, drawing a formal Japanese diplomatic protest; China's Foreign Ministry ",
@@ -468,7 +460,15 @@
         "russia_signal": "Russia's TASS published an expert assessment claiming Russia's Iskander missile system can neutralize Japan's Type-25 surface-to-surface missiles, in direct response to Japan's second counterstrike missile deployment. This follows Russia's formal diplomatic protest over the first Hokkaido deployment"
       },
       "watch_flag": true
+    },
+    "2026-12-13": {
+      "signals": {
+        "china_signal": "China's vice premier used the 89th Nanjing Massacre commemoration to warn that Beijing 'will not allow Japanese militarism' to revive, in a remark the Japan Times characterizes as directed at the Takaichi administration's defense buildup. Asahi Shimbun reported a marked increase in the frequency wit",
+        "dprk_signal": "North Korea's KCNA issued a statement designating Japan's Hokkaido long-range glide missile deployment sites as 'major targets' for its strategic weapons, citing Japan's 'neomilitarism'; the statement was confirmed by NHK World, Reuters, Jiji, and Yonhap and represents the most explicit DPRK targeti",
+        "russia_signal": "No new Russia-specific incidents toward Japan appear in today's articles beyond the ongoing tracker baseline; the detention of Hokkaido Shimbun journalist Yuki Imai and Russia's formal diplomatic protest over the Hokkaido missile deployment remain the most recent confirmed signals."
+      },
+      "watch_flag": true
     }
   },
-  "last_updated": "2026-12-12T12:06:05.969537+00:00"
+  "last_updated": "2026-12-13T12:04:40.944827+00:00"
 }

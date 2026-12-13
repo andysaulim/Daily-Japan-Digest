@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-13",
+    "filename": "2026-12-13.html",
+    "re_line": "DPRK targets Japan missile sites \u00b7 \u00a566.3T defense plan \u00b7 PM Takaichi departs for G20 \u00b7 BOJ rate hike expected \u00b7 Japan-EU economic security",
+    "top_stories": 6,
+    "word_count": 1147
+  },
+  {
     "date": "2026-12-12",
     "filename": "2026-12-12.html",
     "re_line": "Japan sets \u00a566.3T defense plan \u00b7 US 'encouraged' but wants more \u00b7 DPRK 2nd-day missile launches \u00b7 China slams Hokkaido deployment \u00b7 Yen near intervention levels",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 4,
     "word_count": 1359
-  },
-  {
-    "date": "2026-08-15",
-    "filename": "2026-08-15.html",
-    "top_stories": 3,
-    "overnight_items": 4,
-    "word_count": 1679
   }
 ]
