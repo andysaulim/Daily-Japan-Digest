@@ -1,6 +1,13 @@
 {
   "appearances": [
     {
+      "date": "2026-12-14",
+      "activity": "PM Takaichi is attending the G20 summit in Miami and seeking a one-on-one meeting with President Trump; she spoke to the press before departure regarding the summit.",
+      "source": "digest",
+      "url": "",
+      "recorded_at": "2026-12-14T12:08:30.850051+00:00"
+    },
+    {
       "date": "2026-12-13",
       "activity": "Prime Minister Sanae Takaichi departed Japan on Sunday for a five-day US trip to attend the G20 summit in Miami, with a Trump bilateral unconfirmed as of departure.",
       "source": "digest",
@@ -454,14 +461,7 @@
       "source": "digest",
       "url": "",
       "recorded_at": "2026-09-16T11:05:24.215487+00:00"
-    },
-    {
-      "date": "2026-09-14",
-      "activity": "Prime Minister Sanae Takaichi met IEA Executive Director Fatih Birol in Tokyo and called for closer Japan-IEA cooperation on energy security.",
-      "source": "digest",
-      "url": "",
-      "recorded_at": "2026-09-14T13:35:25.065871+00:00"
     }
   ],
-  "last_updated": "2026-12-13T12:04:40.943961+00:00"
+  "last_updated": "2026-12-14T12:08:30.850095+00:00"
 }
