@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-15",
+    "filename": "2026-12-15.html",
+    "re_line": "BOJ rate hike to 31-yr high expected Dec 18 \u00b7 DPRK names Hokkaido missile sites as nuclear targets \u00b7 Takaichi at G20 \u00b7 \u00a566.3T defense plan details \u00b7 Food tax cut enacted",
+    "top_stories": 6,
+    "word_count": 1450
+  },
+  {
     "date": "2026-12-14",
     "filename": "2026-12-14.html",
     "re_line": "Food tax cut enacted \u00b7 Tankan 34-yr high \u00b7 DPRK targets missile sites \u00b7 Takaichi seeks Trump at G20 \u00b7 Astellas man freed",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 4,
     "word_count": 1608
-  },
-  {
-    "date": "2026-08-17",
-    "filename": "2026-08-17.html",
-    "top_stories": 4,
-    "overnight_items": 4,
-    "word_count": 1389
   }
 ]

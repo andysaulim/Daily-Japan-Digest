@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-15": {
-      "signals": {
-        "china_signal": "China's Global Times published pieces urging Japan's leadership to 'face history and break with the militarist past' following new Yasukuni shrine records; China's Foreign Ministry spokesperson also responded to reports of a Heilongjiang provincial delegation visiting a Russia-held island claimed by",
-        "dprk_signal": "North Korea test-fired two types of submarine-launched strategic cruise missiles in the Sea of Japan on Wednesday — confirmed by KCNA — marking the first underwater-launched missile tests in nearly three years; South Korea, the United States, and Japan held trilateral consultations in response, and ",
-        "russia_signal": "Russia's FSB arrested Hokkaido Shimbun reporter Yuki Imai in Sakhalin on espionage allegations; a Russian court ordered two months' pre-trial detention with potential sentence up to 20 years. Russia separately notified Japan of bombing drills in the Kuril Islands (Northern Territories), adding to bi"
-      },
-      "watch_flag": true
-    },
     "2026-10-16": {
       "signals": {
         "china_signal": "China's Foreign Ministry, via Global Times and CGTN, issued formal condemnation of PM Takaichi's remarks leaving 'room for consideration' on Japan hosting nuclear weapons, with the Chinese FM directly attacking Japan's 'growing nuclear ambitions.' Beijing simultaneously pressed Japan to 'face histor",
@@ -468,7 +460,15 @@
         "russia_signal": "North Korea and Russia jointly threatened Japan with countermoves over the missile deployment, per Stars and Stripes; a Mainichi editorial pressed Russia to reverse the extended detention of Hokkaido Shimbun journalist Yuki Imai."
       },
       "watch_flag": true
+    },
+    "2026-12-15": {
+      "signals": {
+        "china_signal": "Prime Minister Takaichi raised concerns at the G20 about China's trade practices and threats to critical mineral supply chains; the Takaichi-Xi handshake occurred but no substantive bilateral was reported. Global Times continued to frame Japan's defense buildup as 'remilitarization,' and separately ",
+        "dprk_signal": "North Korea's ruling party formally announced a 'revised' nuclear buildup policy naming Japan's Hokkaido Type-25 long-range missile deployment sites as 'major targets' for strategic weapons, with North Korea and Russia jointly threatening countermoves; Japan's government called the nuclear threat 'u",
+        "russia_signal": "North Korea and Russia jointly threatened Japan with countermoves over its Hokkaido missile deployment, per Stars and Stripes; no new Russia-specific air or naval incidents near Japan appear in today's articles beyond the ongoing tracker baseline involving the detention of Hokkaido Shimbun journalis"
+      },
+      "watch_flag": true
     }
   },
-  "last_updated": "2026-12-14T12:08:30.850712+00:00"
+  "last_updated": "2026-12-15T12:05:57.420291+00:00"
 }

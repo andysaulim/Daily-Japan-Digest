@@ -1,6 +1,13 @@
 {
   "appearances": [
     {
+      "date": "2026-12-15",
+      "activity": "Prime Minister Sanae Takaichi participated in the G20 summit in Miami, securing a handshake with Chinese President Xi Jinping, holding a bilateral meeting with UK Prime Minister Burnham to reaffirm GCAP, raising concerns with EU Commission President von der Leyen over industrial policy, and extending condolences to Xi over a deadly earthquake in China.",
+      "source": "digest",
+      "url": "",
+      "recorded_at": "2026-12-15T12:05:57.419093+00:00"
+    },
+    {
       "date": "2026-12-14",
       "activity": "PM Takaichi is attending the G20 summit in Miami and seeking a one-on-one meeting with President Trump; she spoke to the press before departure regarding the summit.",
       "source": "digest",
@@ -463,5 +470,5 @@
       "recorded_at": "2026-09-16T11:05:24.215487+00:00"
     }
   ],
-  "last_updated": "2026-12-14T12:08:30.850095+00:00"
+  "last_updated": "2026-12-15T12:05:57.419156+00:00"
 }

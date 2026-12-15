@@ -50,10 +50,10 @@
   },
   "nhk": {
     "pollster": "NHK",
-    "approval": 53.0,
-    "disapproval": 32.1,
-    "as_of": "2026-11-11",
-    "poll_date": "Nov 11, 2026"
+    "approval": 50.7,
+    "disapproval": 34.0,
+    "as_of": "2026-12-15",
+    "poll_date": "Dec 15, 2026"
   },
   "jiji": {
     "pollster": "Jiji",
