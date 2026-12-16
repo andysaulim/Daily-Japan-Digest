@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-16",
+    "filename": "2026-12-16.html",
+    "re_line": "Takaichi-Trump G20 security brief \u00b7 BOJ eyes 31-yr-high rate \u00b7 Xi-Takaichi 90-sec exchange \u00b7 DPRK third launch \u00b7 CDP split",
+    "top_stories": 4,
+    "word_count": 897
+  },
+  {
     "date": "2026-12-15",
     "filename": "2026-12-15.html",
     "re_line": "BOJ rate hike to 31-yr high expected Dec 18 \u00b7 DPRK names Hokkaido missile sites as nuclear targets \u00b7 Takaichi at G20 \u00b7 \u00a566.3T defense plan details \u00b7 Food tax cut enacted",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 4,
     "word_count": 1514
-  },
-  {
-    "date": "2026-08-18",
-    "filename": "2026-08-18.html",
-    "top_stories": 3,
-    "overnight_items": 4,
-    "word_count": 1608
   }
 ]

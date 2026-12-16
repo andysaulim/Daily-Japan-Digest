@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-16": {
-      "signals": {
-        "china_signal": "China's Foreign Ministry, via Global Times and CGTN, issued formal condemnation of PM Takaichi's remarks leaving 'room for consideration' on Japan hosting nuclear weapons, with the Chinese FM directly attacking Japan's 'growing nuclear ambitions.' Beijing simultaneously pressed Japan to 'face histor",
-        "dprk_signal": "North Korea confirmed via KCNA that it test-fired two types of submarine-launched strategic cruise missiles in the Sea of Japan — the first underwater-launched missile tests in nearly three years — with a submarine described as a 'Hunchback'-class making its first at-sea appearance for missile tests",
-        "russia_signal": "Russia notified Japan that it denied consular access to the detained Hokkaido Shimbun reporter Yuki Imai, held on espionage allegations in Sakhalin, with the Russian Ambassador to Japan stating the detention was 'under Russian law.' Russia separately notified Japan of bombing drills in the Kuril Isl"
-      },
-      "watch_flag": true
-    },
     "2026-10-17": {
       "signals": {
         "china_signal": "China's Foreign Ministry spokesperson urged Japan to 'abandon nuclear weapons ambitions' and stated there is 'no room for consideration' for Japan to deviate from its postwar obligations — a direct response to Takaichi's earlier remark that her past comments on 'exceptionally allowing nuclear weapon",
@@ -468,7 +460,15 @@
         "russia_signal": "North Korea and Russia jointly threatened Japan with countermoves over its Hokkaido missile deployment, per Stars and Stripes; no new Russia-specific air or naval incidents near Japan appear in today's articles beyond the ongoing tracker baseline involving the detention of Hokkaido Shimbun journalis"
       },
       "watch_flag": true
+    },
+    "2026-12-16": {
+      "signals": {
+        "china_signal": "Takaichi's 90-second exchange with Xi at the G20 was the longest public contact since bilateral ties faltered over a year ago, but no substantive bilateral occurred; Global Times framed her G20 critical-minerals remarks as a swipe at China and warned the stance hurts ties.",
+        "dprk_signal": "North Korea fired at least one ballistic missile toward the Yellow Sea, its third launch in a week, following Pyongyang's announcement of a revised nuclear posture naming Japan as a target over the Hokkaido Type-25 missile deployment; Japan called the nuclear buildup 'unacceptable.'",
+        "russia_signal": "Takaichi said Trump pledged a firm response over a Japanese journalist detained by Russia; TASS reported Japan-Russia trade turnover rose 20.56% to $710 million in November."
+      },
+      "watch_flag": true
     }
   },
-  "last_updated": "2026-12-15T12:05:57.420291+00:00"
+  "last_updated": "2026-12-16T12:07:27.658287+00:00"
 }
