@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-17": {
-      "signals": {
-        "china_signal": "China's Foreign Ministry spokesperson urged Japan to 'abandon nuclear weapons ambitions' and stated there is 'no room for consideration' for Japan to deviate from its postwar obligations — a direct response to Takaichi's earlier remark that her past comments on 'exceptionally allowing nuclear weapon",
-        "dprk_signal": "North Korea confirmed via KCNA that it tested a new AI-assisted torpedo system (designated 'Zam-2.0'), adding to its October submarine-launched cruise missile tests from a 'Hunchback'-class submarine making its first at-sea appearance for missile tests. North Korea's missile chief also questioned So",
-        "russia_signal": "Russia has formally notified Japan of the detention of Hokkaido Shimbun reporter Yuki Imai in Sakhalin while denying consular access; analysts and sources cited by the Japan Times speculate Russia may seek a prisoner swap, linked to Japan's extradition of a Russian hacker to Germany earlier this mon"
-      },
-      "watch_flag": false
-    },
     "2026-10-18": {
       "signals": {
         "china_signal": "China's Foreign Ministry issued a formal statement declaring there is 'no room for consideration' for Japan to deviate from its postwar international obligations — a direct response to Takaichi's nuclear-hosting remarks — while Beijing simultaneously condemned her Yasukuni offering as 'an affront to",
@@ -468,7 +460,14 @@
         "russia_signal": "Takaichi said Trump pledged a firm response over a Japanese journalist detained by Russia; TASS reported Japan-Russia trade turnover rose 20.56% to $710 million in November."
       },
       "watch_flag": true
+    },
+    "2026-12-17": {
+      "signals": {
+        "china_signal": "China's Foreign Ministry lodged a formal complaint to Japan over a Taiwan economic agreement, per Asahi Shimbun's English feed. At the G20, Xi told Trump the US could export more computing chips to China — a development with direct bearing on Japan's semiconductor export-control alignment with Washi",
+        "dprk_signal": "North Korea fired multiple close-range ballistic missiles (CRBMs) toward the Yellow Sea — its *third weapons launch in a week* — ahead of the South Korea–US summit at Mar-a-Lago on Friday, per Stars and Stripes and Seoul's Joint Chiefs of Staff. Kim Jong Un simultaneously visited a munitions factory"
+      },
+      "watch_flag": true
     }
   },
-  "last_updated": "2026-12-16T12:07:27.658287+00:00"
+  "last_updated": "2026-12-17T12:06:09.953682+00:00"
 }

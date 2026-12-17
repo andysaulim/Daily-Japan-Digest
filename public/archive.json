@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-17",
+    "filename": "2026-12-17.html",
+    "re_line": "BOJ rate hike imminent \u00b7 Security docs revised early \u00b7 GSDF officer death arrests \u00b7 Nuclear sub decision FY27 \u00b7 DPRK third launch",
+    "top_stories": 6,
+    "word_count": 1383
+  },
+  {
     "date": "2026-12-16",
     "filename": "2026-12-16.html",
     "re_line": "Takaichi-Trump G20 security brief \u00b7 BOJ eyes 31-yr-high rate \u00b7 Xi-Takaichi 90-sec exchange \u00b7 DPRK third launch \u00b7 CDP split",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 1,
     "word_count": 1274
-  },
-  {
-    "date": "2026-08-19",
-    "filename": "2026-08-19.html",
-    "top_stories": 3,
-    "overnight_items": 4,
-    "word_count": 1514
   }
 ]

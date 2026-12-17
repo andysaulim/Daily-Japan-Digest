@@ -1,6 +1,13 @@
 {
   "appearances": [
     {
+      "date": "2026-12-17",
+      "activity": "PM Takaichi returned from the G20 in Miami and announced the 2031 Pacific rare-earth commercial extraction target, with the ruling coalition simultaneously approving early revisions to the Three Strategic Documents.",
+      "source": "digest",
+      "url": "",
+      "recorded_at": "2026-12-17T12:06:09.952952+00:00"
+    },
+    {
       "date": "2026-12-16",
       "activity": "Takaichi met Trump on the G20 fringes in Miami to brief him on Japan's security-policy changes, held a brief exchange with Xi Jinping, met South Korean President Lee Jae-myung, and said Trump pledged firm support over a Japanese journalist detained in Russia.",
       "source": "digest",
@@ -461,14 +468,7 @@
       "source": "digest",
       "url": "",
       "recorded_at": "2026-09-18T11:06:27.410862+00:00"
-    },
-    {
-      "date": "2026-09-17",
-      "activity": "Prime Minister Sanae Takaichi presided over her first cabinet reshuffle, retaining core ministers and incorporating a Japan Innovation Party member for the first time.",
-      "source": "digest",
-      "url": "",
-      "recorded_at": "2026-09-17T11:05:59.668563+00:00"
     }
   ],
-  "last_updated": "2026-12-16T12:07:27.657341+00:00"
+  "last_updated": "2026-12-17T12:06:09.953001+00:00"
 }
