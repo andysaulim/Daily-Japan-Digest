@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-18",
+    "filename": "2026-12-18.html",
+    "re_line": "BOJ hikes to 1.5% \u00b7 Security docs overhauled \u00b7 \u00a5410B defense budget \u00b7 China protests Japan-Taiwan deal",
+    "top_stories": 6,
+    "word_count": 948
+  },
+  {
     "date": "2026-12-17",
     "filename": "2026-12-17.html",
     "re_line": "BOJ rate hike imminent \u00b7 Security docs revised early \u00b7 GSDF officer death arrests \u00b7 Nuclear sub decision FY27 \u00b7 DPRK third launch",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 3,
     "word_count": 1610
-  },
-  {
-    "date": "2026-08-20",
-    "filename": "2026-08-20.html",
-    "top_stories": 3,
-    "overnight_items": 1,
-    "word_count": 1274
   }
 ]

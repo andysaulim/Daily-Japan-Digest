@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-18": {
-      "signals": {
-        "china_signal": "China's Foreign Ministry issued a formal statement declaring there is 'no room for consideration' for Japan to deviate from its postwar international obligations — a direct response to Takaichi's nuclear-hosting remarks — while Beijing simultaneously condemned her Yasukuni offering as 'an affront to",
-        "dprk_signal": "North Korea confirmed via KCNA a successful test of the 'Zam-2.0,' a new high-speed AI-assisted precision-guided torpedo with autonomous target detection and guidance capabilities, adding an underwater AI-enabled strike dimension to an October weapons-testing campaign that already includes submarine",
-        "russia_signal": "The Hokkaido Shimbun formally denied that its reporter Yuki Imai, detained by Russia's FSB in Sakhalin on espionage allegations, was acting at the Japanese government's direction; Russia continues to deny consular access, and the case remains the most significant Russia-Japan bilateral incident in t"
-      },
-      "watch_flag": false
-    },
     "2026-10-19": {
       "signals": {
         "china_signal": "China's Ministry of Foreign Affairs lodged a formal protest over PM Takaichi's monetary offering to Yasukuni and the visit by a second cabinet minister. State media Xinhua and Global Times issued coordinated condemnations, with Xinhua calling on Japan to 'confront its past' and Global Times labeling",
@@ -467,7 +459,15 @@
         "dprk_signal": "North Korea fired multiple close-range ballistic missiles (CRBMs) toward the Yellow Sea — its *third weapons launch in a week* — ahead of the South Korea–US summit at Mar-a-Lago on Friday, per Stars and Stripes and Seoul's Joint Chiefs of Staff. Kim Jong Un simultaneously visited a munitions factory"
       },
       "watch_flag": true
+    },
+    "2026-12-18": {
+      "signals": {
+        "china_signal": "China lodged a formal protest over the December 17 Japan-Taiwan economic framework agreement and urged Japan to comply with nuclear non-proliferation obligations after the security document revision. At the G20, Xi told Trump the US could export more computing chips to China; the US said China inacc",
+        "dprk_signal": "North Korea fired multiple close-range ballistic missiles toward the Yellow Sea, its third launch day in a week, and condemned Japan's nuclear-powered submarine plans, saying Japan is readying to become a 'war state.' Kim Jong Un pushed to expand weapons production during a factory visit, per KCNA.",
+        "russia_signal": "Russia said it remains open to dialogue despite Japan's 'prioritization of deterioration of relations,' per TASS."
+      },
+      "watch_flag": true
     }
   },
-  "last_updated": "2026-12-17T12:06:09.953682+00:00"
+  "last_updated": "2026-12-18T12:07:53.629549+00:00"
 }
