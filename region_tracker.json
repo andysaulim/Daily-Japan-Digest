@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-19": {
-      "signals": {
-        "china_signal": "China's Ministry of Foreign Affairs lodged a formal protest over PM Takaichi's monetary offering to Yasukuni and the visit by a second cabinet minister. State media Xinhua and Global Times issued coordinated condemnations, with Xinhua calling on Japan to 'confront its past' and Global Times labeling",
-        "dprk_signal": "KCNA confirmed a successful test of the 'Zam-2.0' AI-assisted high-speed torpedo system, consistent with tracker data from October 17-18. The test adds an autonomous underwater strike dimension to North Korea's October weapons-testing campaign, which has already included submarine-launched cruise mi",
-        "russia_signal": "On the 70th anniversary of the 1956 Japan-Soviet Joint Declaration, Japan reaffirmed pursuit of a territorial solution while Russia maintains its position that the dispute is settled; FSB continues to deny consular access to detained Hokkaido Shimbun reporter Yuki Imai. A Nikkei Asia interview with "
-      },
-      "watch_flag": false
-    },
     "2026-10-20": {
       "signals": {
         "china_signal": "Tokyo asked the US to help persuade Beijing to ease a chokehold on yttrium, warning Japan is 'months' from running out of the critical rare earth and risking a manufacturing shutdown. A China-linked AI agent was separately identified as being used in cyberattacks on Japanese firms, and Chinese state",
@@ -467,7 +459,14 @@
         "russia_signal": "Russia said it remains open to dialogue despite Japan's 'prioritization of deterioration of relations,' per TASS."
       },
       "watch_flag": true
+    },
+    "2026-12-19": {
+      "signals": {
+        "china_signal": "China's Foreign Ministry formally protested the Japan-Taiwan economic framework agreement, per Mainichi. Global Times issued two pieces framing Japan's defense document revision as 'deplorable' and accusing Tokyo's 'right wing' of accelerating remilitarization, consistent with the Beijing messaging ",
+        "dprk_signal": "North Korea's Workers' Party Central Committee plenary session convened, per NHK World, an annual forum at which Kim Jong Un typically sets the following year's strategic priorities including weapons development targets; the meeting's specific agenda items had not been reported by press time."
+      },
+      "watch_flag": false
     }
   },
-  "last_updated": "2026-12-18T12:07:53.629549+00:00"
+  "last_updated": "2026-12-19T12:04:57.912979+00:00"
 }

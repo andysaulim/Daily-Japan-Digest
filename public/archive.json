@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-19",
+    "filename": "2026-12-19.html",
+    "re_line": "BOJ hikes to 1.5% (31-yr high) \u00b7 Defense docs revised \u00b7 M7.4 Hokkaido quake \u00b7 US blacklists 3 Japan firms",
+    "top_stories": 5,
+    "word_count": 1323
+  },
+  {
     "date": "2026-12-18",
     "filename": "2026-12-18.html",
     "re_line": "BOJ hikes to 1.5% \u00b7 Security docs overhauled \u00b7 \u00a5410B defense budget \u00b7 China protests Japan-Taiwan deal",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 3,
     "word_count": 1085
-  },
-  {
-    "date": "2026-08-21",
-    "filename": "2026-08-21.html",
-    "top_stories": 3,
-    "overnight_items": 3,
-    "word_count": 1610
   }
 ]
