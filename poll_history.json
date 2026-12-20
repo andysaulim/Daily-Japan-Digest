@@ -15,10 +15,10 @@
   },
   "ann": {
     "pollster": "ANN",
-    "approval": 50.8,
-    "disapproval": 30.0,
-    "as_of": "2026-11-16",
-    "poll_date": "Nov 16, 2026"
+    "approval": 48.6,
+    "disapproval": 35.2,
+    "as_of": "2026-12-20",
+    "poll_date": "Dec 20, 2026"
   },
   "kyodo": {
     "pollster": "Kyodo",

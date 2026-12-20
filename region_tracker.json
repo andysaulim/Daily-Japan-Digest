@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-20": {
-      "signals": {
-        "china_signal": "Tokyo asked the US to help persuade Beijing to ease a chokehold on yttrium, warning Japan is 'months' from running out of the critical rare earth and risking a manufacturing shutdown. A China-linked AI agent was separately identified as being used in cyberattacks on Japanese firms, and Chinese state",
-        "dprk_signal": "Seoul vowed 'resolute punishment' after North Korea threatened new border measures, per the Japan Times; no new missile launch toward Japan was reported in today's data.",
-        "russia_signal": "Japan criticized Russia over its handling of detained Hokkaido Shimbun reporter Yuki Imai and slammed the lack of consular access; an ex-detainee told Nikkei that Russia wants something in return for the journalist. On the 70th anniversary of the 1956 Japan-Soviet Joint Declaration, Tokyo reaffirmed"
-      },
-      "watch_flag": false
-    },
     "2026-10-21": {
       "signals": {
         "china_signal": "China's Foreign Ministry, via Global Times, reiterated that export controls on Japan are designed to prevent 'remilitarization' and 'nuclear ambitions,' framing Beijing's rare-earth restrictions as legitimate policy rather than coercion — a direct response to Tokyo's reported request to Washington f",
@@ -466,7 +458,14 @@
         "dprk_signal": "North Korea's Workers' Party Central Committee plenary session convened, per NHK World, an annual forum at which Kim Jong Un typically sets the following year's strategic priorities including weapons development targets; the meeting's specific agenda items had not been reported by press time."
       },
       "watch_flag": false
+    },
+    "2026-12-20": {
+      "signals": {
+        "china_signal": "China's Foreign Ministry issued formal protests against Japan's revised Three Strategic Documents, with a spokesperson stating Japan's \"remilitarization attempt must be resolutely thwarted\" and characterizing the revision as a violation of Japan's defense-oriented policy. Global Times separately des",
+        "dprk_signal": "North Korea's Workers' Party Central Committee plenary session continued, per NHK World; the annual forum at which Kim Jong Un typically sets the following year's strategic priorities including weapons development targets. A Defense Express analysis flagged that Japan produces only 30 PAC-3 intercep"
+      },
+      "watch_flag": false
     }
   },
-  "last_updated": "2026-12-19T12:04:57.912979+00:00"
+  "last_updated": "2026-12-20T12:04:11.470247+00:00"
 }
