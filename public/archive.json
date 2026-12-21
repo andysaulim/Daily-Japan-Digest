@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-21",
+    "filename": "2026-12-21.html",
+    "re_line": "Defense document revision draws Pentagon praise & China protests \u00b7 BOJ at 1.5% \u00b7 50K rally outside Diet \u00b7 Cabinet approval flat",
+    "top_stories": 5,
+    "word_count": 1380
+  },
+  {
     "date": "2026-12-20",
     "filename": "2026-12-20.html",
     "re_line": "Japan security docs draw US praise & China protest \u00b7 SDF death scrutiny \u00b7 PAC-3 gap \u00b7 Ukraine aid \u00b7 Export controls",
@@ -844,12 +851,5 @@
     "top_stories": 2,
     "overnight_items": 2,
     "word_count": 1159
-  },
-  {
-    "date": "2026-08-23",
-    "filename": "2026-08-23.html",
-    "top_stories": 3,
-    "overnight_items": 3,
-    "word_count": 857
   }
 ]
