@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-22",
+    "filename": "2026-12-22.html",
+    "re_line": "US chip curbs draw Japan protest \u00b7 SDF death cover-up \u00b7 defense satellite \u00b7 Palau aid \u00b7 Takaichi wages",
+    "top_stories": 5,
+    "word_count": 1335
+  },
+  {
     "date": "2026-12-21",
     "filename": "2026-12-21.html",
     "re_line": "Defense document revision draws Pentagon praise & China protests \u00b7 BOJ at 1.5% \u00b7 50K rally outside Diet \u00b7 Cabinet approval flat",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 3,
     "word_count": 1255
-  },
-  {
-    "date": "2026-08-24",
-    "filename": "2026-08-24.html",
-    "top_stories": 2,
-    "overnight_items": 2,
-    "word_count": 1159
   }
 ]
