@@ -8,10 +8,10 @@
   },
   "asahi": {
     "pollster": "Asahi",
-    "approval": 49.0,
-    "disapproval": 36.0,
-    "as_of": "2026-11-16",
-    "poll_date": "Nov 16, 2026"
+    "approval": 50.0,
+    "disapproval": 34.0,
+    "as_of": "2026-12-23",
+    "poll_date": "Dec 23, 2026"
   },
   "ann": {
     "pollster": "ANN",

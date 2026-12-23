@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-23",
+    "filename": "2026-12-23.html",
+    "re_line": "Record \u00a5151.7T FY2027 budget \u00b7 BOJ Oct minutes show rate-hike consensus \u00b7 China fines Japan rare-earth firms \u00b7 DPRK threatens all of Japan \u00b7 Hamaoka reactor restart frozen",
+    "top_stories": 6,
+    "word_count": 1383
+  },
+  {
     "date": "2026-12-22",
     "filename": "2026-12-22.html",
     "re_line": "US chip curbs draw Japan protest \u00b7 SDF death cover-up \u00b7 defense satellite \u00b7 Palau aid \u00b7 Takaichi wages",
@@ -844,12 +851,5 @@
     "top_stories": 4,
     "overnight_items": 3,
     "word_count": 1061
-  },
-  {
-    "date": "2026-08-25",
-    "filename": "2026-08-25.html",
-    "top_stories": 3,
-    "overnight_items": 3,
-    "word_count": 1255
   }
 ]
