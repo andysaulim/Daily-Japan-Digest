@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-24",
+    "filename": "2026-12-24.html",
+    "re_line": "BOJ's Ueda flags AI as rate-hike variable \u00b7 Record \u00a5144T FY2027 budget approved \u00b7 DPRK escalates Japan warnings \u00b7 Japan-Palau summit \u00b7 Diet seat cut enacted",
+    "top_stories": 6,
+    "word_count": 1455
+  },
+  {
     "date": "2026-12-23",
     "filename": "2026-12-23.html",
     "re_line": "Record \u00a5151.7T FY2027 budget \u00b7 BOJ Oct minutes show rate-hike consensus \u00b7 China fines Japan rare-earth firms \u00b7 DPRK threatens all of Japan \u00b7 Hamaoka reactor restart frozen",
@@ -844,12 +851,5 @@
     "top_stories": 4,
     "overnight_items": 4,
     "word_count": 1621
-  },
-  {
-    "date": "2026-08-26",
-    "filename": "2026-08-26.html",
-    "top_stories": 4,
-    "overnight_items": 3,
-    "word_count": 1061
   }
 ]
