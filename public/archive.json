@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-25",
+    "filename": "2026-12-25.html",
+    "re_line": "Japan-US host-nation support +50% \u00b7 Record \u00a5151T budget approved \u00b7 Tokyo CPI 3.1% \u00b7 SMA \u00b7 Futenma talks begin",
+    "top_stories": 6,
+    "word_count": 1400
+  },
+  {
     "date": "2026-12-24",
     "filename": "2026-12-24.html",
     "re_line": "BOJ's Ueda flags AI as rate-hike variable \u00b7 Record \u00a5144T FY2027 budget approved \u00b7 DPRK escalates Japan warnings \u00b7 Japan-Palau summit \u00b7 Diet seat cut enacted",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 1,
     "word_count": 1146
-  },
-  {
-    "date": "2026-08-27",
-    "filename": "2026-08-27.html",
-    "top_stories": 4,
-    "overnight_items": 4,
-    "word_count": 1621
   }
 ]
