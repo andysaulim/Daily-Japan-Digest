@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-26",
+    "filename": "2026-12-26.html",
+    "re_line": "Record \u00a51.66T host-nation deal \u00b7 $82.8B defense budget \u00b7 BOJ AI-rate signal \u00b7 GSDF death scandal widens",
+    "top_stories": 5,
+    "word_count": 1372
+  },
+  {
     "date": "2026-12-25",
     "filename": "2026-12-25.html",
     "re_line": "Japan-US host-nation support +50% \u00b7 Record \u00a5151T budget approved \u00b7 Tokyo CPI 3.1% \u00b7 SMA \u00b7 Futenma talks begin",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 1,
     "word_count": 1118
-  },
-  {
-    "date": "2026-08-28",
-    "filename": "2026-08-28.html",
-    "top_stories": 3,
-    "overnight_items": 1,
-    "word_count": 1146
   }
 ]
