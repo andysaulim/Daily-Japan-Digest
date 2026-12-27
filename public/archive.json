@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-27",
+    "filename": "2026-12-27.html",
+    "re_line": "Japan FY2027 record budget \u00b7 SDF airport/port designations \u00b7 NATO procurement probe \u00b7 SMFG-Yes Bank \u00b7 Diet reform",
+    "top_stories": 6,
+    "word_count": 788
+  },
+  {
     "date": "2026-12-26",
     "filename": "2026-12-26.html",
     "re_line": "Record \u00a51.66T host-nation deal \u00b7 $82.8B defense budget \u00b7 BOJ AI-rate signal \u00b7 GSDF death scandal widens",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 0,
     "word_count": 916
-  },
-  {
-    "date": "2026-08-29",
-    "filename": "2026-08-29.html",
-    "top_stories": 3,
-    "overnight_items": 1,
-    "word_count": 1118
   }
 ]
