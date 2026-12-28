@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-28",
+    "filename": "2026-12-28.html",
+    "re_line": "Seki resignation, 2nd Takaichi exit \u00b7 BOJ weak-yen warnings at 1.5% \u00b7 Yen past 162 on Cuba strike \u00b7 US eases arms-export rules",
+    "top_stories": 6,
+    "word_count": 931
+  },
+  {
     "date": "2026-12-27",
     "filename": "2026-12-27.html",
     "re_line": "Japan FY2027 record budget \u00b7 SDF airport/port designations \u00b7 NATO procurement probe \u00b7 SMFG-Yes Bank \u00b7 Diet reform",
@@ -844,12 +851,5 @@
     "top_stories": 0,
     "overnight_items": 1,
     "word_count": 625
-  },
-  {
-    "date": "2026-08-30",
-    "filename": "2026-08-30.html",
-    "top_stories": 3,
-    "overnight_items": 0,
-    "word_count": 916
   }
 ]
