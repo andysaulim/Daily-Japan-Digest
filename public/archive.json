@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-29",
+    "filename": "2026-12-29.html",
+    "re_line": "Second cabinet exit \u00b7 Yen at 162 \u00b7 BOJ rate-hike pace \u00b7 Korea summit set \u00b7 Cuba strike response",
+    "top_stories": 6,
+    "word_count": 996
+  },
+  {
     "date": "2026-12-28",
     "filename": "2026-12-28.html",
     "re_line": "Seki resignation, 2nd Takaichi exit \u00b7 BOJ weak-yen warnings at 1.5% \u00b7 Yen past 162 on Cuba strike \u00b7 US eases arms-export rules",
@@ -844,12 +851,5 @@
     "top_stories": 1,
     "overnight_items": 2,
     "word_count": 1269
-  },
-  {
-    "date": "2026-08-31",
-    "filename": "2026-08-31.html",
-    "top_stories": 0,
-    "overnight_items": 1,
-    "word_count": 625
   }
 ]
