@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-30",
+    "filename": "2026-12-30.html",
+    "re_line": "Kim labels Japan 'cancerous presence' \u00b7 Nikkei posts 20% annual surge \u00b7 Yen spike alerts intervention \u00b7 SMFG-Yes Bank $5.7B deal \u00b7 China envoy standoff",
+    "top_stories": 6,
+    "word_count": 1307
+  },
+  {
     "date": "2026-12-29",
     "filename": "2026-12-29.html",
     "re_line": "Second cabinet exit \u00b7 Yen at 162 \u00b7 BOJ rate-hike pace \u00b7 Korea summit set \u00b7 Cuba strike response",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 2,
     "word_count": 1363
-  },
-  {
-    "date": "2026-09-01",
-    "filename": "2026-09-01.html",
-    "top_stories": 1,
-    "overnight_items": 2,
-    "word_count": 1269
   }
 ]

@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-10-30": {
-      "signals": {
-        "china_signal": "China's Foreign Ministry urged 'vigilance against forces in Japan smearing China through cultural products' in direct response to the Japanese spy drama 'Vivant,' per Xinhua and CGTN — escalating state-media pressure on Japanese cultural exports into official diplomatic language. Separately, the NYT",
-        "dprk_signal": "North Korea fired approximately ten short-range ballistic missiles toward the Sea of Japan from the Wonsan area on October 29-30, with the projectiles landing outside Japan's EEZ per South Korean and Japanese defense assessments. The salvo — described by multiple outlets as among the largest in rece",
-        "russia_signal": "The Japan Times editorial board called on Tokyo to press Moscow harder over the detention of Hokkaido Shimbun reporter Yuki Imai on espionage charges in Sakhalin, with Russian consular access still denied and no resolution in sight. No new military or territorial signal from Russia toward Japan in t"
-      },
-      "watch_flag": false
-    },
     "2026-10-31": {
       "signals": {
         "china_signal": "China's Foreign Ministry, via Xinhua and CGTN, urged 'vigilance against forces in Japan smearing China through cultural products' — a continued escalation of Beijing's state-media pressure campaign targeting Japanese cultural exports into official diplomatic language. Separately, the Global Times re",
@@ -447,7 +439,15 @@
         "russia_signal": "No new Russian air, naval, or territorial incidents near Japan appear today; the active pressure points remain Russia's entry bans on 16 Japanese executives and the detention of Hokkaido Shimbun journalist Yuki Imai."
       },
       "watch_flag": false
+    },
+    "2026-12-30": {
+      "signals": {
+        "china_signal": "Japan is withholding agrément for a new Chinese consul in Osaka while Beijing continues to block Japan's consul-general appointment to Chongqing, sustaining a parallel consular standoff. Chinese buyers accounted for approximately *46%* of recorded foreign property acquisitions near sensitive sites i",
+        "dprk_signal": "Kim Jong Un's year-end policy address designated Japan the 'most serious' regional security threat and a 'cancerous presence' in Northeast Asia, escalating beyond prior KCNA warnings naming specific Hokkaido missile sites. A Nikkei investigation simultaneously reported that AI tools are enabling Nor",
+        "russia_signal": "Japan's new ambassador to Russia delivered a formal demand for the release of detained Hokkaido Shimbun journalist Yuki Imai, the first such demand from the new ambassador since taking his Moscow post. A Japanese parliamentarian told TASS he expects Tokyo-Moscow ties to improve in 2027, a view out o"
+      },
+      "watch_flag": false
     }
   },
-  "last_updated": "2026-12-29T12:07:51.203850+00:00"
+  "last_updated": "2026-12-30T12:04:57.796939+00:00"
 }
