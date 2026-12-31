@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-31",
+    "filename": "2026-12-31.html",
+    "re_line": "Senkaku CCG hits record 358 days \u00b7 BOJ tightening risk \u00b7 Takaichi defense-economy tension \u00b7 Education minister fallout \u00b7 Nikkei poll 58%",
+    "top_stories": 6,
+    "word_count": 1297
+  },
+  {
     "date": "2026-12-30",
     "filename": "2026-12-30.html",
     "re_line": "Kim labels Japan 'cancerous presence' \u00b7 Nikkei posts 20% annual surge \u00b7 Yen spike alerts intervention \u00b7 SMFG-Yes Bank $5.7B deal \u00b7 China envoy standoff",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 3,
     "word_count": 1296
-  },
-  {
-    "date": "2026-09-02",
-    "filename": "2026-09-02.html",
-    "top_stories": 3,
-    "overnight_items": 2,
-    "word_count": 1363
   }
 ]
