@@ -1,6 +1,13 @@
 {
   "appearances": [
     {
+      "date": "2027-01-01",
+      "activity": "Prime Minister **Sanae Takaichi** issued her New Year's Reflection via the Prime Minister's Office, pledging to make economic growth 'felt in daily life' and prioritizing fiscal policy and proactive, independent diplomacy for 2027.",
+      "source": "digest",
+      "url": "",
+      "recorded_at": "2027-01-01T12:05:22.586955+00:00"
+    },
+    {
       "date": "2026-12-31",
       "activity": "Prime Minister Takaichi issued a warning to foreign leaders about impersonation messages sent in her name, urging verification through official channels, per Asahi Shimbun reporting on December 31.",
       "source": "digest",
@@ -419,14 +426,7 @@
       "source": "digest",
       "url": "",
       "recorded_at": "2026-10-04T17:52:20.209975+00:00"
-    },
-    {
-      "date": "2026-10-02",
-      "activity": "PM Takaichi met with Qatari PM Sheikh Mohammed bin Abdulrahman Al-Thani in Tokyo, agreeing on close coordination for Middle East de-escalation, and separately made a public statement warning retailers against absorbing food tax cuts without passing savings to consumers.",
-      "source": "digest",
-      "url": "",
-      "recorded_at": "2026-10-02T11:06:34.179689+00:00"
     }
   ],
-  "last_updated": "2026-12-31T12:04:39.217247+00:00"
+  "last_updated": "2027-01-01T12:05:22.586996+00:00"
 }

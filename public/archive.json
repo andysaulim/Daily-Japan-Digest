@@ -1,5 +1,12 @@
 [
   {
+    "date": "2027-01-01",
+    "filename": "2027-01-01.html",
+    "re_line": "Takaichi New Year address \u00b7 BOJ at 31-year rate high \u00b7 DPRK missile buildup vs Japan \u00b7 Yen 40-year-end low \u00b7 April elections loom",
+    "top_stories": 6,
+    "word_count": 1173
+  },
+  {
     "date": "2026-12-31",
     "filename": "2026-12-31.html",
     "re_line": "Senkaku CCG hits record 358 days \u00b7 BOJ tightening risk \u00b7 Takaichi defense-economy tension \u00b7 Education minister fallout \u00b7 Nikkei poll 58%",
@@ -844,12 +851,5 @@
     "top_stories": 4,
     "overnight_items": 3,
     "word_count": 1271
-  },
-  {
-    "date": "2026-09-03",
-    "filename": "2026-09-03.html",
-    "top_stories": 3,
-    "overnight_items": 3,
-    "word_count": 1296
   }
 ]

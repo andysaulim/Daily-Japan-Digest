@@ -1,13 +1,5 @@
 {
   "daily_signals": {
-    "2026-11-01": {
-      "signals": {
-        "china_signal": "Global Times published a piece citing an unnamed expert calling the US-Japan-ROK coordination framework evidence of 'strategic anxiety' and claiming it 'could undermine regional stability under the guise of stability maintenance' — Beijing's standard framing against trilateral alliance deepening. No",
-        "dprk_signal": "North Korea tested a new cluster-munition warhead for tactical ballistic missiles, with Kim Jong Un observing; KCNA claimed the system can destroy *130 hectares* and vowed to field multiple variants by year-end. USNI News also reported a coordinated Russia-North Korea missile test in the Western Pac",
-        "russia_signal": "Former residents of the Northern Territories conducted an aerial memorial flight near the disputed islands, which has become necessary because Russia and Japan have suspended exchange programs; no new Russian military activity near Hokkaido or the Sea of Okhotsk is reported in today's data. The Mote"
-      },
-      "watch_flag": false
-    },
     "2026-11-03": {
       "signals": {
         "china_signal": "China's Foreign Ministry urged 'relevant parties to stick to political settlement' of the Korean Peninsula issue following North Korea's cluster-warhead cruise missile test, per Global Times — Beijing's standard framing deflecting pressure from Pyongyang's escalatory testing while signaling to Tokyo",
@@ -447,7 +439,15 @@
         "russia_signal": "No new Russian air, naval, or territorial incidents near Japan appear in today's articles; the active pressure points remain Russia's December entry bans on 16 Japanese executives and the ongoing detention of Hokkaido Shimbun journalist Yuki Imai."
       },
       "watch_flag": false
+    },
+    "2027-01-01": {
+      "signals": {
+        "china_signal": "Mainichi/Kyodo analysis published December 31 confirmed China conducted unilateral exploratory gas drilling in February near the Japan-China joint development zone in the East China Sea, without Japanese participation — a violation of the bilateral arrangement's terms. The stalled consular standoff ",
+        "dprk_signal": "Multiple South Korean outlets report analyst consensus that North Korea is expected to expand medium-range missile development specifically targeting Japan in 2027, with ICBM test launches also assessed as possible; Pyongyang separately announced two additional ICBM units and claimed a ballistic mis",
+        "russia_signal": "No new Russian air, naval, or territorial incidents near Japan appear in today's articles; the active pressure points remain Russia's entry bans on 16 Japanese company executives and the continued detention of Hokkaido Shimbun journalist Yuki Imai."
+      },
+      "watch_flag": false
     }
   },
-  "last_updated": "2026-12-31T12:04:39.218169+00:00"
+  "last_updated": "2027-01-01T12:05:22.587554+00:00"
 }
