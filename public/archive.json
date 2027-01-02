@@ -1,5 +1,12 @@
 [
   {
+    "date": "2027-01-02",
+    "filename": "2027-01-02.html",
+    "re_line": "Takaichi urges Mideast diplomacy \u00b7 DPRK expands anti-missile program \u00b7 Japan food tax cut debate \u00b7 Severe weather \u00b7 Chip engineer push",
+    "top_stories": 5,
+    "word_count": 834
+  },
+  {
     "date": "2027-01-01",
     "filename": "2027-01-01.html",
     "re_line": "Takaichi New Year address \u00b7 BOJ at 31-year rate high \u00b7 DPRK missile buildup vs Japan \u00b7 Yen 40-year-end low \u00b7 April elections loom",
@@ -844,12 +851,5 @@
     "top_stories": 3,
     "overnight_items": 2,
     "word_count": 1219
-  },
-  {
-    "date": "2026-09-04",
-    "filename": "2026-09-04.html",
-    "top_stories": 4,
-    "overnight_items": 3,
-    "word_count": 1271
   }
 ]

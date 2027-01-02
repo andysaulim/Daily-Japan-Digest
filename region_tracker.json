@@ -447,7 +447,15 @@
         "russia_signal": "No new Russian air, naval, or territorial incidents near Japan appear in today's articles; the active pressure points remain Russia's entry bans on 16 Japanese company executives and the continued detention of Hokkaido Shimbun journalist Yuki Imai."
       },
       "watch_flag": false
+    },
+    "2027-01-02": {
+      "signals": {
+        "china_signal": "No new China Coast Guard or PLA activity near the Senkakus appears in today's articles; the parallel consular standoff — Japan withholding agrément for a Chinese consul in Osaka while Beijing blocks Japan's consul-general to Chongqing — remains unresolved per the prior-day baseline. An Asahi Shimbun",
+        "dprk_signal": "Multiple South Korean outlets and analysts report North Korea is expected to expand medium-range missile development specifically targeting Japan in 2027, with ICBM test launches also assessed as possible. Kim Jong Un separately claimed a 'pivotal breakthrough' in an air defense missile system with ",
+        "russia_signal": "No new Russian air, naval, or territorial incidents near Japan appear in today's articles. The active pressure points remain Russia's entry bans on 16 Japanese company executives and the continued detention of Hokkaido Shimbun journalist Yuki Imai."
+      },
+      "watch_flag": false
     }
   },
-  "last_updated": "2027-01-01T12:05:22.587554+00:00"
+  "last_updated": "2027-01-02T12:04:26.855554+00:00"
 }
